@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/xml_to_json.dir/main.cpp.o CMakeFiles/xml_to_json.dir/src/XmlToJsonConverter.cpp.o CMakeFiles/xml_to_json.dir/src/XmlUtils.cpp.o -o xml_to_json  -Wl,-rpath,/opt/homebrew/lib /opt/homebrew/lib/libtinyxml2.11.0.0.dylib

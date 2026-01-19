@@ -1,0 +1,3 @@
+/Users/ayush/Documents/XmlToJsonConverter/build/CMakeFiles/xml_to_json.dir
+/Users/ayush/Documents/XmlToJsonConverter/build/CMakeFiles/edit_cache.dir
+/Users/ayush/Documents/XmlToJsonConverter/build/CMakeFiles/rebuild_cache.dir
